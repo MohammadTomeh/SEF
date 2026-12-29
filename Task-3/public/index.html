@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <main class="weather-card">
+    <h1><span aria-hidden="true">☀</span> Weather App</h1>
+    <form id="weather-form">
+      <label class="sr-only" for="country-input">Country name</label>
+      <input id="country-input" name="country" type="text"
+             placeholder="Enter country name" maxlength="100"
+             autocomplete="off" required>
+      <button id="submit-button" type="submit">
+        <span class="spinner" hidden aria-hidden="true"></span>
+        <span id="button-label">Get Weather</span>
+      </button>
+    </form>
+    <p id="status" class="sr-only" role="status"></p>
+    <p id="error" class="error" role="alert" hidden></p>
+    <dl id="results" class="results" hidden>
+      <div class="result-row">
+        <span aria-hidden="true" class="icon">⌖</span>
+        <dt>Country</dt><dd id="country"></dd>
+      </div>
+      <div class="result-row">
+        <span aria-hidden="true" class="icon">◎</span>
+        <dt>Latitude</dt><dd id="latitude"></dd>
+      </div>
+      <div class="result-row">
+        <span aria-hidden="true" class="icon">◎</span>
+        <dt>Longitude</dt><dd id="longitude"></dd>
+      </div>
+      <div class="result-row">
+        <span aria-hidden="true" class="icon">☁</span>
+        <dt>Temperature</dt><dd id="temperature"></dd>
+      </div>
+    </dl>
+    <footer>
+      Weather: <a href="https://open-meteo.com/">Open-Meteo</a>
+      · Location: <a href="https://www.geonames.org/">GeoNames</a>
+    </footer>
+  </main>
+</body>
+</html>

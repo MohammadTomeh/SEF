@@ -1,0 +1,26 @@
+{
+  "name": "task4-expense-tracker",
+  "version": "1.0.0",
+  "description": "Personal Expense Tracker API",
+  "main": "src/app.js",
+  "scripts": {
+    "test": "node --test test/smoke.test.js",
+    "start": "node src/app.js",
+    "test:integration": "node --test test/api.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.24.15",
+    "validator": "^13.15.35"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.1.0"
+  }
+}

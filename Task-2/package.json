@@ -1,0 +1,13 @@
+{
+  "name": "country-weather-cli",
+  "version": "1.0.0",
+  "description": "Task 2: Country weather from a terminal",
+  "private": true,
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test tests/weather.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}

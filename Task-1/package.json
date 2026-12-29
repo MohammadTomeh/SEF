@@ -1,0 +1,9 @@
+{
+  "name": "nodejs-people-task",
+  "version": "1.0.0",
+  "private": true,
+  "main": "app.js",
+  "dependencies": {
+    "yargs": "17.7.2"
+  }
+}
